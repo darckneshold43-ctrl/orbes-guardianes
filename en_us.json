@@ -1,0 +1,13 @@
+{
+  "item.orbesguardianes.orbe_fuego": "Fire Orb",
+  "guardian.orbesguardianes.fuego": "Brasaroth",
+  "item.orbesguardianes.orbe_agua": "Water Orb",
+  "guardian.orbesguardianes.agua": "Mareon",
+  "item.orbesguardianes.orbe_tierra": "Earth Orb",
+  "guardian.orbesguardianes.tierra": "Terragor",
+  "item.orbesguardianes.orbe_viento": "Wind Orb",
+  "guardian.orbesguardianes.viento": "Zefirax",
+  "entity.orbesguardianes.guardian": "Guardian",
+  "entity.orbesguardianes.thrown_orb": "Thrown Orb",
+  "message.orbesguardianes.active": "You already have an active guardian"
+}
